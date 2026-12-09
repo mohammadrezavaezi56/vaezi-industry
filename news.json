@@ -1,16 +1,17 @@
 {
-  "updatedAt": "2026-12-09T03:43:09+00:00",
+  "updatedAt": "2026-12-09T20:47:22+00:00",
   "mix": {
     "iranTargetPercent": 90,
     "worldTargetPercent": 10
   },
   "feedStatus": {
     "configuredFeeds": 49,
-    "successfulFeeds": 46,
+    "successfulFeeds": 45,
     "warnings": [
-      "گردشگری خراسان و شمال شرق: HTTP Error 429: Too Many Requests",
-      "آموزش گردشگری: HTTP Error 429: Too Many Requests",
-      "ورود گردشگران بین‌المللی: HTTP Error 429: Too Many Requests"
+      "اقامتگاه بوم‌گردی: HTTP Error 429: Too Many Requests",
+      "سرمایه‌گذاری گردشگری: HTTP Error 429: Too Many Requests",
+      "گردشگری تهران و آذربایجان: HTTP Error 429: Too Many Requests",
+      "گردشگری خراسان و شمال شرق: HTTP Error 429: Too Many Requests"
     ]
   },
   "items": [
