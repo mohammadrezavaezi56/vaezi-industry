@@ -1,19 +1,13 @@
 {
-  "updatedAt": "2026-12-18T12:36:34+00:00",
+  "updatedAt": "2026-12-18T21:55:17+00:00",
   "mix": {
     "iranTargetPercent": 90,
     "worldTargetPercent": 10
   },
   "feedStatus": {
     "configuredFeeds": 49,
-    "successfulFeeds": 44,
-    "warnings": [
-      "سرمایه‌گذاری گردشگری: HTTP Error 429: Too Many Requests",
-      "موزه‌ها و گردشگری فرهنگی: HTTP Error 429: Too Many Requests",
-      "گردشگری تهران و آذربایجان: HTTP Error 429: Too Many Requests",
-      "گردشگری غرب و مرکز: HTTP Error 429: Too Many Requests",
-      "باشگاه خبرنگاران جوان: <urlopen error _ssl.c:1130: The handshake operation timed out>"
-    ]
+    "successfulFeeds": 49,
+    "warnings": []
   },
   "items": [
     {
@@ -1566,7 +1560,7 @@
       "contentType": "news",
       "body": "وزیر میراث‌فرهنگی از برنامه‌ریزی برای خرید تضمینی آثار هنرمندان دارای معلولیت و ایجاد فرصت‌های اشتغال پایدار برای آنان خبر داد.\n\nاین نمونه برای رصد روند جهانی است؛ شرایط بازار، مقررات، امنیت، زیرساخت و ساختار سفر کشورها متفاوت است و نتیجه را نمی‌توان مستقیم به ایران تعمیم داد.",
       "context": "این نمونه برای رصد روند جهانی است؛ شرایط بازار، مقررات، امنیت، زیرساخت و ساختار سفر کشورها متفاوت است و نتیجه را نمی‌توان مستقیم به ایران تعمیم داد.",
-      "archived": false
+      "archived": true
     },
     {
       "id": "rss-4cd40e88060cb2",
