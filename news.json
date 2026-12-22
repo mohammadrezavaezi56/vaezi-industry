@@ -1,31 +1,14 @@
 {
-  "updatedAt": "2026-12-21T15:02:01+00:00",
+  "updatedAt": "2026-12-22T00:28:57+00:00",
   "mix": {
     "iranTargetPercent": 90,
     "worldTargetPercent": 10
   },
   "feedStatus": {
     "configuredFeeds": 49,
-    "successfulFeeds": 31,
+    "successfulFeeds": 48,
     "warnings": [
-      "پلتفرم‌های اقامت: HTTP Error 429: Too Many Requests",
-      "ثبت جهانی آثار ایران: HTTP Error 429: Too Many Requests",
-      "تسهیلات گردشگری: HTTP Error 429: Too Many Requests",
-      "گردشگری ساحلی: HTTP Error 429: Too Many Requests",
-      "طبیعت‌گردی و اکوتوریسم: HTTP Error 429: Too Many Requests",
-      "گردشگری ریلی: HTTP Error 429: Too Many Requests",
-      "نمایشگاه و رویدادهای گردشگری: HTTP Error 429: Too Many Requests",
-      "آمار اقامتگاه‌ها: HTTP Error 429: Too Many Requests",
-      "فناوری سفر: HTTP Error 429: Too Many Requests",
-      "گردشگری اصفهان و یزد: HTTP Error 429: Too Many Requests",
-      "گردشگری تهران و آذربایجان: HTTP Error 429: Too Many Requests",
-      "گردشگری خراسان و شمال شرق: HTTP Error 429: Too Many Requests",
-      "اقتصاد اقامت: HTTP Error 429: Too Many Requests",
-      "گردشگری تاریخی ایران: HTTP Error 429: Too Many Requests",
-      "گردشگری خاورمیانه: HTTP Error 429: Too Many Requests",
-      "روندهای گردشگری جهانی: HTTP Error 429: Too Many Requests",
-      "هتل و پایداری: HTTP Error 429: Too Many Requests",
-      "باشگاه خبرنگاران جوان: <urlopen error _ssl.c:1130: The handshake operation timed out>"
+      "باشگاه خبرنگاران جوان: <urlopen error timed out>"
     ]
   },
   "items": [
