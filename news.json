@@ -1,16 +1,14 @@
 {
-  "updatedAt": "2026-12-23T22:52:26+00:00",
+  "updatedAt": "2026-12-24T05:57:55+00:00",
   "mix": {
     "iranTargetPercent": 90,
     "worldTargetPercent": 10
   },
   "feedStatus": {
     "configuredFeeds": 49,
-    "successfulFeeds": 46,
+    "successfulFeeds": 48,
     "warnings": [
-      "گردشگری جنوب: HTTP Error 429: Too Many Requests",
-      "باشگاه خبرنگاران جوان: <urlopen error _ssl.c:1130: The handshake operation timed out>",
-      "خبرگزاری مهر: The read operation timed out"
+      "باشگاه خبرنگاران جوان: <urlopen error _ssl.c:1130: The handshake operation timed out>"
     ]
   },
   "items": [
