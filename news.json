@@ -1,14 +1,17 @@
 {
-  "updatedAt": "2026-12-25T05:53:25+00:00",
+  "updatedAt": "2026-12-25T13:38:12+00:00",
   "mix": {
     "iranTargetPercent": 90,
     "worldTargetPercent": 10
   },
   "feedStatus": {
     "configuredFeeds": 49,
-    "successfulFeeds": 47,
+    "successfulFeeds": 44,
     "warnings": [
-      "باشگاه خبرنگاران جوان: <urlopen error _ssl.c:1130: The handshake operation timed out>",
+      "هتل و اقامت: HTTP Error 429: Too Many Requests",
+      "جاذبه‌های گردشگری: HTTP Error 429: Too Many Requests",
+      "گردشگری غرب و مرکز: HTTP Error 429: Too Many Requests",
+      "باشگاه خبرنگاران جوان: <urlopen error timed out>",
       "خبرگزاری مهر: The read operation timed out"
     ]
   },
